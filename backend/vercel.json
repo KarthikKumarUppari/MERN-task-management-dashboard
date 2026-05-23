@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm install",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "env": [
+    "USE_MOCK_DB",
+    "MONGODB_URI",
+    "JWT_SECRET",
+    "PORT"
+  ]
+}
