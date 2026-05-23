@@ -3,7 +3,7 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "framework": "vite",
-  "env": [
-    "VITE_API_URL"
-  ]
+  "env": {
+    "VITE_API_URL": "@vite-api-url"
+  }
 }
